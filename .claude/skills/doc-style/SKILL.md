@@ -1,6 +1,6 @@
 ---
 name: "doc-style"
-description: "Copyediting rules for Ze's public-facing documentation (root READMEs, VISION.md, CONTRIBUTING.md, SECURITY.md, and docs/*.md). Apply George Orwell's six rules and an ASD-STE100-inspired plain-English discipline whenever drafting or editing these files. Does not apply to specs/, CLAUDE.md, or AGENTS.md."
+description: "Copyediting rules for Ze's public-facing documentation (root READMEs, VISION.md, CONTRIBUTING.md, SECURITY.md, and docs/*.md). Apply George Orwell's six rules and an ASD-STE100-inspired plain-English discipline whenever drafting or editing these files. Does not apply to specs/, CLAUDE.md, AGENTS.md, or docs/agents/."
 metadata:
   scope: "docs"
 user-invocable: true
@@ -15,7 +15,7 @@ Use this whenever drafting, editing, or reviewing prose in:
 `plugins/README.md`, and any file under `docs/`.
 
 **Out of scope:** `specs/` (design specs follow spec-kit conventions, not this
-style), `CLAUDE.md`, `AGENTS.md` (agent instructions, not reader-facing prose).
+style), `CLAUDE.md`, `AGENTS.md`, `docs/agents/` (agent instructions, not reader-facing prose).
 
 ## Orwell's six rules
 

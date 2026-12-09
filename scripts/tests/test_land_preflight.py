@@ -22,7 +22,10 @@ def world(tmp_path):
     git(ground, "config", "user.email", "a@b")
     git(ground, "config", "user.name", "t")
     (ground / "Makefile").write_text("lint:\n\t@true\n")
-    (ground / "AGENTS.md").write_text("| 200 | Thing | Implemented |\n")
+    (ground / "docs" / "agents").mkdir(parents=True)
+    (ground / "docs" / "agents" / "phase-status.md").write_text(
+        "| 200 | Thing | Implemented |\n"
+    )
     (ground / "specs").mkdir()
     (ground / "specs" / "README.md").write_text(
         "| 200 | [Thing](phases/200-thing/spec.md) | ✅ Implemented |\n"
@@ -192,7 +195,13 @@ def _phase(root, spec_status, tasks, agents="Implemented", readme="✅ Implement
             "✅ Implemented",
             "spec.md Status",
         ),
-        ("Implemented", "- [x] T001 a\n", "Planned", "✅ Implemented", "AGENTS.md row"),
+        (
+            "Implemented",
+            "- [x] T001 a\n",
+            "Planned",
+            "✅ Implemented",
+            "phase-status.md row",
+        ),
         (
             "Implemented",
             "- [x] T001 a\n",

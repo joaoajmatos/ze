@@ -1,6 +1,6 @@
 # Contributing to Ze
 
-Ze is a solo-maintained personal project. It is pre-v1, self-hosted, and in active development. Contributions are welcome, and the bar is practical: changes should be clean, tested, and easy to reason about. Before you build, read [VISION.md](VISION.md) and [AGENTS.md](AGENTS.md), which maps the repository. This guide takes you from zero to a merged PR.
+Ze is a solo-maintained personal project. It is pre-v1, self-hosted, and in active development. Contributions are welcome, and the bar is practical: changes should be clean, tested, and easy to reason about. Before you build, read [VISION.md](VISION.md) and [AGENTS.md](AGENTS.md), which links to the repository map and the coding rules. This guide takes you from zero to a merged PR.
 
 ---
 
@@ -109,7 +109,7 @@ See [docs/adding-an-agent.md](docs/adding-an-agent.md) for the full authoring gu
 
 ## Adding a database migration
 
-Every package that owns tables owns its own Alembic chain. `ze_api/cli/migrate.py` runs all the chains against one `alembic_version` table. [AGENTS.md](AGENTS.md#migration-ownership) lists each package, its prefix, and its tables.
+Every package that owns tables owns its own Alembic chain. `ze_api/cli/migrate.py` runs all the chains against one `alembic_version` table. [docs/agents/migrations.md](docs/agents/migrations.md) lists each package, its prefix, and its tables.
 
 1. Put the new file in the owning package's `migrations/versions/` directory, for example `core/cognition/ze-worldstate/ze_worldstate/migrations/versions/`.
 2. Name it `{revision}_{feature}.py`, with the package prefix (for ze-worldstate, `zw`). The revision ID matches the file prefix. Never use a phase name.

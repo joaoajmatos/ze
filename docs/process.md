@@ -94,7 +94,7 @@ The Maestro uses the `ze-land-floor` skill. After the land, Ground runs `make pr
 
 1. The floor shares no history with `main`, or merging `main` into it conflicts.
 2. The floor or Ground has untracked files that `.git/info/exclude` does not cover.
-3. A fully ticked phase does not read Implemented in its `spec.md`, the AGENTS.md table and `specs/README.md` (`check_phase_status.py`).
+3. A fully ticked phase does not read Implemented in its `spec.md`, the phase table in `docs/agents/phase-status.md` and `specs/README.md` (`check_phase_status.py`).
 4. The diff adds a file under `specs/arch/`.
 5. No green receipt exists for the floor HEAD, or the receipt lacks a gate the diff needs.
 6. The APPROVE review records do not form a chain from the merge base to HEAD.

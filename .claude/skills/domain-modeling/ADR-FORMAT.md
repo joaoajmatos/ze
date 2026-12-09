@@ -28,7 +28,7 @@ Only include these when they add genuine value. Most ADRs won't need them.
 - **Considered Options**: only when the rejected alternatives are worth remembering
 - **Consequences**: only when non-obvious downstream effects need to be called out
 
-Link a new ADR from the place that relies on it (AGENTS.md's stack table or a phase spec) when it changes how agents work.
+Link a new ADR from the place that relies on it (the stack table in `docs/agents/architecture.md` or a phase spec) when it changes how agents work.
 
 ## When to offer an ADR
 

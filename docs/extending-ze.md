@@ -361,7 +361,7 @@ Create a `migrations/` directory (with `env.py` and `versions/`) in your package
 `ZePlugin` subclass to return it. Use a package-specific revision prefix (`zcal`, `zn`, `zfin`, …)
 and filename pattern `{revision}_{feature}.py`. Write raw SQL via `op.execute()` — no ORM.
 
-See `AGENTS.md` § Migration ownership and `plugins/ze-calendar/ze_calendar/migrations/` for an example.
+See [agents/migrations.md](agents/migrations.md) and `plugins/ze-calendar/ze_calendar/migrations/` for an example.
 
 ---
 

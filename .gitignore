@@ -41,8 +41,9 @@ logs/
 .claude/*
 !.claude/skills/
 !.claude/settings.json
+!.claude/rules/
 
-# graphify knowledge graph (full-repo local cache; see AGENTS.md)
+# graphify knowledge graph (full-repo local cache; see docs/agents/graphify.md)
 graphify-out/
 
 # OS / IDE

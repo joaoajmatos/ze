@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""A phase whose tasks are all ticked must read Implemented in spec.md, the AGENTS.md table and specs/README.md.
+"""A phase whose tasks are all ticked must read Implemented in spec.md, the phase table and specs/README.md.
+
+The phase table is docs/agents/phase-status.md (moved out of AGENTS.md).
 
 The reverse holds too: a spec marked Implemented may not have open tasks.
 Usage: check_phase_status.py [feature_dir ...]   (default: phases numbered 160 and up)  exit 1 on drift.
@@ -10,6 +12,7 @@ import sys
 from pathlib import Path
 
 FIRST_CHECKED_PHASE = 160
+PHASE_TABLE = Path("docs/agents/phase-status.md")
 TASK = re.compile(r"^- \[([ xX])\] T\d{3}[a-z]?\b", re.M)
 SPEC_STATUS = re.compile(r"^\*\*Status:?\*\*:?\s*(.+)$", re.M)
 
@@ -50,11 +53,11 @@ def check(feature: Path, agents: str, readme: str) -> list[str]:
             )
         if agents_row is not None and not agents_done:
             errs.append(
-                f"{feature.name}: all tasks ticked but the AGENTS.md row says {agents_row!r}"
+                f"{feature.name}: all tasks ticked but the docs/agents/phase-status.md row says {agents_row!r}"
             )
         if agents_row is None:
             errs.append(
-                f"{feature.name}: all tasks ticked but AGENTS.md has no phase row for {number}"
+                f"{feature.name}: all tasks ticked but docs/agents/phase-status.md has no phase row for {number}"
             )
         if readme_row is not None and not readme_done:
             errs.append(
@@ -75,7 +78,7 @@ def main(argv: list[str]) -> int:
         for d in sorted(Path("specs/phases").glob("*/"))
         if d.name[:3].isdigit() and int(d.name[:3]) >= FIRST_CHECKED_PHASE
     ]
-    agents = Path("AGENTS.md").read_text()
+    agents = PHASE_TABLE.read_text()
     readme = Path("specs/README.md").read_text()
     errs = [e for d in dirs for e in check(d, agents, readme)]
     print("\n".join(errs) or "phase status: ok")

@@ -1,4 +1,4 @@
-"""Plugin code reaches the engine only through ze_sdk.*; see AGENTS.md "Imports"."""
+"""Plugin code reaches the engine only through ze_sdk.*; see docs/agents/python.md "Imports"."""
 
 import ast
 from pathlib import Path
