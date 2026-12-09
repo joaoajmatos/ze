@@ -1,4 +1,4 @@
-"""OpenAPI rules every REST route follows (AGENTS.md "OpenAPI")."""
+"""OpenAPI rules every REST route follows (docs/agents/python.md "OpenAPI")."""
 
 from __future__ import annotations
 

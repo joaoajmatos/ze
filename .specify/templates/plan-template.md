@@ -129,7 +129,7 @@ schema fields and test fixtures every other lane builds against; list the files]
 | lead | Sonnet ENG lead | shared files: router, places, query keys, app shell, generated client; integration | T001, T00x, ... | - | [name] |
 | a | Sonnet ENG | [user story A's files] | ... | contract step | [name] |
 | jr1 | Haiku JR | [pure, test-specified files] | ... | contract step | [name] |
-| docs | Haiku DOCS | docs/, AGENTS.md rows, specs index | ... | each story's merge | [name] |
+| docs | Haiku DOCS | docs/, docs/agents/phase-status.md rows, specs index | ... | each story's merge | [name] |
 
 **Rules**: one lane per file; shared files belong to `lead` and other lanes request changes;
 each lane works in its own git worktree on a sub-branch of the floor branch, and `lead` merges

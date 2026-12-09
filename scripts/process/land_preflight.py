@@ -92,7 +92,7 @@ def check_phase(floor: Path) -> list[str]:
     try:
         os.chdir(floor)
         agents, readme = (
-            Path("AGENTS.md").read_text(),
+            check_phase_status.PHASE_TABLE.read_text(),
             Path("specs/README.md").read_text(),
         )
         dirs = [

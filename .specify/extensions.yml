@@ -19,5 +19,5 @@ hooks:
     optional: false
     priority: 10
     prompt: Execute speckit.process.after-implement?
-    description: Check that a fully ticked phase reads Implemented in spec.md, AGENTS.md and specs/README.md
+    description: Check that a fully ticked phase reads Implemented in spec.md, docs/agents/phase-status.md and specs/README.md
     condition: null
