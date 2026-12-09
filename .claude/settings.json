@@ -61,6 +61,30 @@
           }
         ]
       }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "manual|auto",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.maestri-ze/compact-pre.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ~/.maestri-ze/compact-post.sh",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   }
 }
